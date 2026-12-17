@@ -21,7 +21,7 @@ This is the sacred `alacritty.toml` config of the legendary **fr13nd230**. It tu
 | 📐 **134×28 Columns/Lines** | A perfectly curated startup size, not too big, not too small | `Goldilocks approved` |
 | ⌨️ **Super+W to Quit** | Close the terminal like a boss | `YEET` |
 | 🔄 **Live Config Reload** | Change config, see changes instantly. No restarts. | `magic ✨` |
-| 🪟 **Buttonless Decorations** | No ugly window buttons cluttering your vibe | `minimalist god` |
+| 🪟 **Buttonless Decorations** | No ugly window buttons cluttering your vibe | `minimalist` |
 
 ---
 
